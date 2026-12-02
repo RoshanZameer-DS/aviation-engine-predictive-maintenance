@@ -4,12 +4,17 @@
 
 I spent 14 years in aviation maintenance planning and production control, so the question I care about is not "what is the RMSE?" but "when do we take the engine off the wing, and what does being wrong cost?"
 
+## Try it live (nothing to install)
+
+- **[Fleet Control Tower](https://roshanzameer-ds.github.io/aviation-engine-predictive-maintenance/)** (GitHub Pages) · [same dashboard on Hugging Face](https://huggingface.co/spaces/Roshanz/Aviation_Fleet_Control_Tower)
+- **[Aviation Engine Maintenance Planner](https://aviation-engine-planner.streamlit.app/)** (Streamlit): change the alert levels and costs and watch the savings recalculate. Free apps sleep when idle, so the first load can take a few seconds.
+
 **Two dashboards from one project**
 
-| | What it is | Run it |
-|---|---|---|
-| **Fleet Control Tower** | A standalone interactive dashboard (single HTML page, no server): fleet status, most at-risk engines, forecasts with uncertainty bands, pull-vs-schedule cost curves | open `docs/index.html`, or host `docs/` on GitHub Pages |
-| **Aviation Engine Maintenance Planner** | A Streamlit app: engine-by-engine detail, adjustable alert levels and cost assumptions, live recalculation of the savings | `streamlit run app/streamlit_app.py`, or Docker |
+| | What it is | Live | Run it yourself |
+|---|---|---|---|
+| **Fleet Control Tower** | A standalone interactive dashboard (single HTML page, no server): fleet status, most at-risk engines, forecasts with uncertainty bands, pull-vs-schedule cost curves | [GitHub Pages](https://roshanzameer-ds.github.io/aviation-engine-predictive-maintenance/) · [Hugging Face](https://huggingface.co/spaces/Roshanz/Aviation_Fleet_Control_Tower) | open `docs/index.html` |
+| **Aviation Engine Maintenance Planner** | A Streamlit app: engine-by-engine detail, adjustable alert levels and cost assumptions, live recalculation of the savings | [Streamlit](https://aviation-engine-planner.streamlit.app/) | `streamlit run app/streamlit_app.py`, or Docker |
 
 ![Fleet Control Tower](images/control_tower_overview.jpg)
 ![Forecasts and cost curves](images/control_tower_forecast.jpg)
