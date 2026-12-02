@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.pytest_cache/
+# NASA data is downloaded by `python src/download_data.py` (44 MB), not committed
+data/raw/

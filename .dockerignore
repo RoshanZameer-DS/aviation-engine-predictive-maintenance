@@ -1,0 +1,10 @@
+.git
+data
+docs
+images
+models
+tests
+src
+__pycache__
+.pytest_cache
+*.log

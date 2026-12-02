@@ -1,0 +1,316 @@
+{
+  "FD001": {
+    "info": "1 operating condition, 1 fault mode (HPC degradation)",
+    "n_train_engines": 100,
+    "n_test_engines": 100,
+    "n_features": 57,
+    "sensors_kept": [
+      "s2",
+      "s3",
+      "s4",
+      "s7",
+      "s8",
+      "s9",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "models": {
+      "Age-only baseline": {
+        "test": {
+          "rmse": 32.06206277431342,
+          "mae": 26.169328160575777,
+          "nasa_score": 4095.9671698149577
+        }
+      },
+      "Ridge": {
+        "test": {
+          "rmse": 19.88009770206153,
+          "mae": 15.752426261354362,
+          "nasa_score": 707.4046342467806
+        }
+      },
+      "Gradient boosting": {
+        "test": {
+          "rmse": 16.77837375166536,
+          "mae": 12.09390817374016,
+          "nasa_score": 436.31055137258846
+        },
+        "interval_80_coverage": 0.7
+      }
+    },
+    "oof_rmse_capped": 15.06614911878088,
+    "top_sensors": [
+      "s11",
+      "s4",
+      "s12",
+      "s7"
+    ],
+    "alarm_30": {
+      "engines_needing_visit": 25,
+      "caught": 17,
+      "false_alarms": 2
+    },
+    "policy_holdout": {
+      "saving_mean": 0.5425182860603911,
+      "saving_sd": 0.0987502452893983,
+      "saving_min": 0.2527644633215813,
+      "predictive_cost": 0.005666035957871894,
+      "scheduled_cost": 0.012407197081143293,
+      "predictive_fail": 0.010666666666666666,
+      "scheduled_fail": 0.02266666666666667,
+      "threshold_median": 9.0,
+      "interval_median": 130.0
+    },
+    "policy_sensitivity": {
+      "2": 0.3574893492205399,
+      "5": 0.5021054738285343,
+      "10": 0.5316026973840708,
+      "20": 0.5015266672018218,
+      "50": 0.47475406063651926
+    }
+  },
+  "FD002": {
+    "info": "6 operating conditions, 1 fault mode (HPC degradation)",
+    "n_train_engines": 260,
+    "n_test_engines": 259,
+    "n_features": 65,
+    "sensors_kept": [
+      "s2",
+      "s3",
+      "s4",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "models": {
+      "Age-only baseline": {
+        "test": {
+          "rmse": 38.17343175559397,
+          "mae": 31.711771974230267,
+          "nasa_score": 37767.08095109017
+        }
+      },
+      "Ridge": {
+        "test": {
+          "rmse": 29.964581740382112,
+          "mae": 22.10759806893116,
+          "nasa_score": 12245.819880841784
+        }
+      },
+      "Gradient boosting": {
+        "test": {
+          "rmse": 27.447498715656742,
+          "mae": 18.731075002998953,
+          "nasa_score": 9745.372793059
+        },
+        "interval_80_coverage": 0.6447876447876448
+      }
+    },
+    "oof_rmse_capped": 15.829613818348362,
+    "top_sensors": [
+      "s11",
+      "s4",
+      "s15",
+      "s17"
+    ],
+    "alarm_30": {
+      "engines_needing_visit": 61,
+      "caught": 59,
+      "false_alarms": 3
+    },
+    "policy_holdout": {
+      "saving_mean": 0.5134855191197897,
+      "saving_sd": 0.033172343682361244,
+      "saving_min": 0.41167360531656494,
+      "predictive_cost": 0.005494571310335854,
+      "scheduled_cost": 0.011314100091793174,
+      "predictive_fail": 0.0041025641025641026,
+      "scheduled_fail": 0.018461538461538463,
+      "threshold_median": 12.0,
+      "interval_median": 135.0
+    },
+    "policy_sensitivity": {
+      "2": 0.38175230022653944,
+      "5": 0.4700899699211852,
+      "10": 0.510039463161539,
+      "20": 0.5308303034499908,
+      "50": 0.502977217901978
+    }
+  },
+  "FD003": {
+    "info": "1 operating condition, 2 fault modes (HPC + fan degradation)",
+    "n_train_engines": 100,
+    "n_test_engines": 100,
+    "n_features": 65,
+    "sensors_kept": [
+      "s2",
+      "s3",
+      "s4",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "models": {
+      "Age-only baseline": {
+        "test": {
+          "rmse": 35.30190397600616,
+          "mae": 28.8847461809789,
+          "nasa_score": 9225.40519192772
+        }
+      },
+      "Ridge": {
+        "test": {
+          "rmse": 20.504481788564814,
+          "mae": 16.502828776952075,
+          "nasa_score": 931.2005346679382
+        }
+      },
+      "Gradient boosting": {
+        "test": {
+          "rmse": 16.745593965266238,
+          "mae": 12.491219422515071,
+          "nasa_score": 535.6590736909347
+        },
+        "interval_80_coverage": 0.62
+      }
+    },
+    "oof_rmse_capped": 13.6409623857819,
+    "top_sensors": [
+      "s11",
+      "s4",
+      "s17",
+      "s3"
+    ],
+    "alarm_30": {
+      "engines_needing_visit": 20,
+      "caught": 16,
+      "false_alarms": 0
+    },
+    "policy_holdout": {
+      "saving_mean": 0.6162101307275483,
+      "saving_sd": 0.05677842642018355,
+      "saving_min": 0.38431217680336704,
+      "predictive_cost": 0.0044590517371178254,
+      "scheduled_cost": 0.011686274465558194,
+      "predictive_fail": 0.0033333333333333335,
+      "scheduled_fail": 0.021333333333333336,
+      "threshold_median": 9.0,
+      "interval_median": 140.0
+    },
+    "policy_sensitivity": {
+      "2": 0.4725059579766485,
+      "5": 0.5923127046732884,
+      "10": 0.6140809102993827,
+      "20": 0.6115908050937573,
+      "50": 0.6230232450496933
+    }
+  },
+  "FD004": {
+    "info": "6 operating conditions, 2 fault modes (HPC + fan degradation)",
+    "n_train_engines": 249,
+    "n_test_engines": 248,
+    "n_features": 65,
+    "sensors_kept": [
+      "s2",
+      "s3",
+      "s4",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s17",
+      "s20",
+      "s21"
+    ],
+    "models": {
+      "Age-only baseline": {
+        "test": {
+          "rmse": 47.753828269022435,
+          "mae": 39.5612426633082,
+          "nasa_score": 147533.921397885
+        }
+      },
+      "Ridge": {
+        "test": {
+          "rmse": 32.273692374543394,
+          "mae": 25.474750269757614,
+          "nasa_score": 8977.936649683641
+        }
+      },
+      "Gradient boosting": {
+        "test": {
+          "rmse": 27.737818346683124,
+          "mae": 20.050875617672354,
+          "nasa_score": 5607.88115775402
+        },
+        "interval_80_coverage": 0.5443548387096774
+      }
+    },
+    "oof_rmse_capped": 15.36248524252044,
+    "top_sensors": [
+      "s11",
+      "s4",
+      "s17",
+      "s3"
+    ],
+    "alarm_30": {
+      "engines_needing_visit": 53,
+      "caught": 46,
+      "false_alarms": 4
+    },
+    "policy_holdout": {
+      "saving_mean": 0.590505079232465,
+      "saving_sd": 0.035646685381793934,
+      "saving_min": 0.5376599021767369,
+      "predictive_cost": 0.005033230169855104,
+      "scheduled_cost": 0.012367879574480265,
+      "predictive_fail": 0.0058666666666666685,
+      "scheduled_fail": 0.026133333333333335,
+      "threshold_median": 21.0,
+      "interval_median": 140.0
+    },
+    "policy_sensitivity": {
+      "2": 0.426944672060809,
+      "5": 0.5330846309060734,
+      "10": 0.5793636807624468,
+      "20": 0.5940254571740405,
+      "50": 0.582527429022216
+    }
+  },
+  "_meta": {
+    "rul_cap": 125,
+    "cost_units": "planned visit = 1, failure = 10, unused cycle = 0.005"
+  }
+}
