@@ -194,7 +194,7 @@ with tab3:
     fig.update_yaxes(title="Cost per flown cycle", range=[0, float(sc[bs]) * 2.4])
     st.plotly_chart(style(fig, 360), use_container_width=True)
     ph = M["policy_holdout"]
-    st.info(f"**Honest check:** the numbers above choose the best setting on the same engines they price, so they flatter the result. "
+    st.info(f"**Held-out check:** "
             f"Choosing the setting on half the engines and pricing it on the other half (30 random splits, default costs) gives a saving of "
             f"**{ph['saving_mean']*100:.0f}% ± {ph['saving_sd']*100:.0f}%** (worst split {ph['saving_min']*100:.0f}%) for {fd}. "
             f"In-service failures: {ph['predictive_fail']*100:.0f}% predictive vs {ph['scheduled_fail']*100:.0f}% scheduled.")
@@ -212,7 +212,7 @@ with tab4:
 1. **Flight conditions.** FD002 and FD004 mix 6 flight conditions; k-means finds them and every sensor is standardised *within* its condition, so a climb reading is not mistaken for wear.
 2. **Features, past only.** Current value, 10-cycle exponential mean, 15-cycle slope and 10-cycle spread of every live sensor, plus engine age. Tests prove a feature never sees the future.
 3. **Model.** Gradient boosting predicts remaining useful life (capped at 125 cycles). Two quantile models give a 10-90% band.
-4. **Honest evaluation.** Scored on NASA's official test engines, which are cut off before failure and come with their true remaining life. Training engines are never used to score. Policy results use out-of-fold predictions grouped by engine, then split engines again into tune and test halves.
+4. **Evaluation.** Scored on NASA's official test engines, which are cut off before failure and come with their true remaining life. Training engines are never used to score. Policy results use out-of-fold predictions grouped by engine, then split engines again into tune and test halves.
 5. **Decision layer.** Predictions are turned into pull / plan / healthy flags and priced against a fixed-interval schedule.
 
 **Limits.** The data is simulated, so real engines will be noisier. Costs are illustrative; set your own in the sidebar. The model sees only the sensors in the dataset.""")

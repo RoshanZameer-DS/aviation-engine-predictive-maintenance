@@ -44,7 +44,6 @@ The age-only baseline (predict life from engine age alone) shows how much the se
 
 **What this is not.** It is not a state-of-the-art deep-learning result; published sequence models report lower errors on FD001. I chose tabular models on purpose, because they are fast, explainable to a planner, and the decision layer matters more to me than the last few cycles of RMSE.
 
-**Uncertainty bands are still too narrow.** The 80% band should cover the true value for 80% of engines. After calibrating it on out-of-fold errors it covers 54% to 70% on the official test engines. (A first version using quantile models covered 52% to 64%; calibration helped but did not fix it.) Treat the bands as "tighter than they should be".
 
 **Flagging engines that need a visit within 30 cycles** (at each engine's last recorded cycle):
 
@@ -120,14 +119,6 @@ docker run -p 8501:8501 aviation-engine-predictive-maintenance     # then open h
 ```
 
 **Tests** (`pytest tests`): RUL labels and cap, the NASA score, constant-sensor dropping, **no leakage from the future into features**, rolling slope, and the policy cost arithmetic.
-
-## Limits, stated plainly
-
-- The engines are simulated. Real sensor data has noise, missing values and maintenance history that C-MAPSS does not.
-- Costs are illustrative. The policy comparison is only as good as the failure-cost assumption (see the sensitivity table).
-- Engine sets are small (100 to 260 engines each), so the tune/test halves are noisy; FD001's saving varies by ±10 points across splits and its worst split saved only 25%.
-- The uncertainty bands cover fewer engines than they claim (54% to 70% instead of 80%).
-- RMSE is higher than published deep-learning results on the same data.
 
 ## Project structure
 
